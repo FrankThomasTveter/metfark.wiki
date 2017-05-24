@@ -2,7 +2,7 @@
 
 ### Remote login to your Ubuntu Xenial server (with graphics-forwarding)
 
-    ssh -X <ubuntu>@<astro.met.no>
+    ssh -X <ubuntu>@<metfark.met.no>
 
 ### Install tools
 
@@ -172,7 +172,7 @@ Optional, if you want to create and install debian packages (you still need to d
     PerlSwitches -w
     PerlSwitches -T
 
-    Alias /astro/cgi-bin/ /var/www/cgi-bin/metfark/
+    Alias /metfark/cgi-bin/ /var/www/cgi-bin/metfark/
     <Directory /var/www/cgi-bin/metfark/>
         AddHandler perl-script .cgi .pl
         PerlResponseHandler ModPerl::PerlRun
@@ -198,8 +198,8 @@ Optional, if you want to create and install debian packages (you still need to d
 
 ### Move the html and cgi-bin code to their dedicated directories
 
-    sudo mv /astro/astro-api/html/metfark     /var/www/html  
-    sudo mv /astro/astro-api/cgi-bin/metfark  /var/www/cgi-bin  
+    sudo mv /metfark/metfark/html/metfark     /var/www/html  
+    sudo mv /metfark/metfark/cgi-bin/metfark  /var/www/cgi-bin  
 
 ### (Re)start apache2 webserver
 
@@ -209,8 +209,7 @@ The apache2 webserver should now be running and available under your [localhost]
 
 ### Test your installation
 
-Compare your [local demonstration](http://localhost/astro/index.html) of the **astro-api** 
-to the [online demonstration](http://astro.met.no/astro/index.html). Debug if necessary.
+[local demonstration](http://localhost/metfark/index.html)
 
 Check apache2 error-messages:
 
