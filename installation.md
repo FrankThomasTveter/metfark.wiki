@@ -30,6 +30,19 @@ Install emacs (and get rid of the default electric-indentation-mode):
 
      echo "(when (fboundp 'electric-indent-mode) (electric-indent-mode -1))" >> ~/.emacs
 
+Install `fimex`
+
+    sudo add-apt-repository ppa:heiko-klein/fimex
+
+    sudo apt-get update
+
+    apt-cache search fimex
+
+    sudo apt-get install libfimexf-dev
+
+Install perl library
+
+     sudo apt-get install libcapture-tiny-perl
 
 Optional, if you will make debian-packages (with self-testing):
 
