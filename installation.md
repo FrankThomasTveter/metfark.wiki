@@ -20,10 +20,6 @@
  
     sudo apt install -y gparted
 
-    ### you need the following for the pre-relase:
-    # sudo apt-get install -y libdatetime-perl
-    # sudo apt-get install -y libxml-libxml-perl
-
 Install emacs (and get rid of the default electric-indentation-mode):
 
      sudo apt-get install -y emacs
@@ -42,7 +38,11 @@ Install `fimex`
 
 Install perl library
 
-     sudo apt-get install -y libcapture-tiny-perl
+    sudo apt-get install -y libcapture-tiny-perl
+
+    # sudo apt-get install -y libdatetime-perl
+
+    sudo apt-get install -y libxml-libxml-perl
 
 Optional, if you will make debian-packages (with self-testing):
 
