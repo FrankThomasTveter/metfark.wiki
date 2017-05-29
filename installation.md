@@ -32,7 +32,7 @@ Install emacs (and get rid of the default electric-indentation-mode):
 
 Install `fimex`
 
-    sudo add-apt-repository ppa:heiko-klein/fimex
+    sudo add-apt-repository ppa:met-norway/fimex
 
     sudo apt-get update
 
