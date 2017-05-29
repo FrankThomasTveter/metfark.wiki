@@ -38,7 +38,7 @@ Install `fimex`
 
     apt-cache search fimex
 
-    sudo apt-get install -y libfimexf-dev
+    sudo apt-get install -y libfimexf-dev libnetcdff-dev
 
 Install perl library
 
