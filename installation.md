@@ -28,7 +28,7 @@ Install emacs (and get rid of the default electric-indentation-mode):
 
 Install `fimex`
 
-    sudo add-apt-repository ppa:met-norway/fimex
+    sudo add-apt-repository -y ppa:met-norway/fimex
 
     sudo apt-get update
 
