@@ -42,7 +42,7 @@ Install `fimex`
 
 Install perl library
 
-     sudo apt-get install libcapture-tiny-perl
+     sudo apt-get install -y libcapture-tiny-perl
 
 Optional, if you will make debian-packages (with self-testing):
 
