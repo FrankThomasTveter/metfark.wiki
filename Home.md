@@ -10,7 +10,7 @@ The output products are:
 3. The colocation output, a XML file that contains detailed colocated data from one observation- and model- index,
 4. The Table- and graphics- output file, which contains data from one or more colocation data sets.
 
-The system contains a parser that is used extensively, and it is capable of colocating **Radiosonde data** with **Ensemble forecasts**.
+The system contains a flexible parser that is used extensively. The resulting system is for instance capable of colocating **Radiosonde data** with **Ensemble forecasts**.
 
 The metfark contains all code and setup instructions for installing and running the **metfark** on an Apache2 webserver on Ubuntu Xenial.
 
