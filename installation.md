@@ -99,7 +99,8 @@ Kill the `sudo su` shell:
 
     git clone https://github.com/FrankThomasTveter/metfark
 
-    emacs /metfark/metfark/metfark/fark/lib/farkdir.pm # edit directory paths...
+    #  emacs /metfark/metfark/metfark/fark/lib/farkdir.pm # edit directory paths...
+    perl -pi -w -e 's|elysium|metfark|g;' /metfark/metfark/metfark/fark/lib/farkdir.pm
 
 ### Compile the **metfark** code
 
