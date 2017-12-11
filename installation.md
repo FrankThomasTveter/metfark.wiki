@@ -45,6 +45,8 @@ Install perl library
 
     sudo apt-get install -y libfile-copy-recursive-perl
 
+    sudo apt-get install -y liburi-encode-perl
+
 Optional, if you will make debian-packages (with self-testing):
 
     sudo apt-get -y install gdebi-core
