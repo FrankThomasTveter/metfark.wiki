@@ -28,13 +28,10 @@ Install emacs (and get rid of the default electric-indentation-mode):
 
 Install `fimex`
 
-    sudo add-apt-repository -y ppa:met-norway/fimex
-
-    sudo apt-get update
-
-    apt-cache search fimex
-
-    sudo apt-get install -y libfimexf-dev libnetcdff-dev
+    # sudo add-apt-repository -y ppa:met-norway/fimex
+    # sudo apt-get update
+    # apt-cache search fimex
+    # sudo apt-get install -y libfimexf-dev libnetcdff-dev
 
 Install perl library
 
@@ -43,6 +40,9 @@ Install perl library
     # sudo apt-get install -y libdatetime-perl
 
     sudo apt-get install -y libxml-libxml-perl
+
+    sudo apt-get install -y libfile-touch-perl 
+
 
 Optional, if you will make debian-packages (with self-testing):
 
