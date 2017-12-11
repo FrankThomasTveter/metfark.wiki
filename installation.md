@@ -217,8 +217,9 @@ Optional, if you want to create and install debian packages (you still need to d
 ### Move the html and cgi-bin code to their dedicated directories
 
     cd /metfark/metfark
-    sudo mv html/metfark     /var/www/html  
-    sudo mv cgi-bin/metfark  /var/www/cgi-bin  
+    mkdir -f  /var/www/html   /var/www/cgi-bin
+    sudo mv html/metfark/*     /var/www/html  
+    sudo mv cgi-bin/metfark/*  /var/www/cgi-bin  
 
 ### (Re)start apache2 webserver
 
