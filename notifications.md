@@ -1,0 +1,1 @@
+2017.12.11  Metfark is now capable of producing table files, and running customised splus scripts. Metfark will be ported to "lustre", so that it is available for Beta-testing at met.no. More functions will be added to the message filter, for instance a message-thinning-function for Radiosonde data - which may contain thousands of height-levels in one BUFR message.
