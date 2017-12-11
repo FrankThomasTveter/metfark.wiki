@@ -109,6 +109,8 @@ Kill the `sudo su` shell:
 
     sudo make install
 
+    sudo updatedb    # update "locate" database
+
 Optional, if you want to create and install debian packages (you still need to do `sudo make install`):
 
     debuild -i -us -uc -b
