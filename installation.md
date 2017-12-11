@@ -242,3 +242,93 @@ Check access to "dummy" webpage:
      firefox localhost/metfark/cgi-bin/test.pl
 
 Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
+
+### Re-install **metfark**
+
+    cd /metfark
+
+    rm -rf metfark.old; mv metfark metfark.old
+
+    git clone https://github.com/FrankThomasTveter/metfark 
+
+    cd metfark/metfark/fark;./run.sh
+
+    sudo rm -rf /var/www/html/metfark;    sudo mv /astro/metfark/html/metfark     /var/www/html
+
+    sudo rm -rf /var/www/cgi-bin/metfark; sudo mv /astro/metfark/cgi-bin/metfark  /var/www/cgi-bin  
+
+    sudo service apache2 restart
+
+### Notes on local **metfark** installation
+If you can not run root commands (sudo), and have to run the scripts offline from the command line, you must install **metfark** locally. Your commands are then typically:
+
+    git clone https://github.com/FrankThomasTveter/metfark 
+
+    cd metfark/metfark/;make
+
+    cd fark;perl Makefile.PL; make clean; perl Makefile.PL; make
+
+To execute your `offline.pl` script, perl needs to know where the **metfark** system files can be found:
+
+       fark/farkdata.pm 
+       fark/farkdir.pm 
+       fark/fark.pm 
+       auto/fark/fark.so
+
+Use `perl -V` to see the default perl library search directories that perl will search for these files.
+You may specify additional perl library search directories using a `use lib` statement in your script, for instance:
+
+      #!/usr/bin/perl
+      #
+      use 5.006;
+      use lib '/tmp/build_ee1ebcc2df7a4ead15b8692674cde431/metfark/metfark/fark/perl/blib';
+      use fark::fark;
+      ...
+
+Several `use lib` statements can be used. Perl expects to find the directory `fark/`, that contains the file `fark.pm`, in one of the perl library search directories. 
+
+### Notes on local gfortran installation
+
+If you have a local **gfortran** installation, perl will need to know the path to the gfortran library file, typically named `libgfortran.a` or `libgfortran.so`, before it creates the **metfark** object. If **metfark** is compiled without this information, you will typically get a warning of the type 
+
+      cd fark/perl;perl Makefile.PL; make clean; perl Makefile.PL; make
+      ...
+      Warning (mostly harmless): No library found for -lgfortran 
+      ...
+
+If you ignore this warning and try to execute the `offline.pl` script, perl will abort saying 
+
+      fark.so: undefined symbol: _gfortran_st_open
+
+To fix this you should try to specify the directory where the gfortran library resides in a `-L/full/path/` statement in the `LIBS` variable in the `metfark/metfark/fark/Makefile.PL` file before re-compiling **metfark** in `metfark/metfark/fark`:
+
+      make clean; perl Makefile.PL; make
+
+### Location of **metfark** system files
+In a standard **metfark** installation, the perl library search directories are
+
+      perl -V
+      ...
+      @INC:
+      /etc/perl
+      /usr/local/lib/x86_64-linux-gnu/perl/5.22.1
+      /usr/local/share/perl/5.22.1
+      /usr/lib/x86_64-linux-gnu/perl5/5.22
+      /usr/share/perl5
+      /usr/lib/x86_64-linux-gnu/perl/5.22
+      /usr/share/perl/5.22
+      /usr/local/lib/site_perl
+      /usr/lib/x86_64-linux-gnu/perl-base
+      .
+
+The **metfark** system files are located at:
+
+      /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/fark/farkdata.pm
+      /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/fark/farkdir.pm
+      /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/fark/fark.pm
+      /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/auto/fark/fark.so
+      /usr/local/lib/x86_64-linux-gnu/perl/5.22.1/fark/Api.pm
+
+Note that **metfark** system files are here located in the perl library search directory `/usr/local/lib/x86_64-linux-gnu/perl/5.22.1`.
+
+
