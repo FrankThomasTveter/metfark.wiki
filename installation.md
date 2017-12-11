@@ -222,8 +222,8 @@ Optional, if you want to create and install debian packages (you still need to d
 
     cd /metfark/metfark
     sudo mkdir -p  /var/www/html/metfark   /var/www/cgi-bin/metfark
-    sudo cp -pd html/*     /var/www/html/metfark  
-    sudo cp -pd cgi-bin/*  /var/www/cgi-bin/metfark  
+    sudo cp -prd html/*     /var/www/html/metfark  
+    sudo cp -prd cgi-bin/*  /var/www/cgi-bin/metfark  
 
 ### (Re)start apache2 webserver
 
