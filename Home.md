@@ -1,6 +1,16 @@
-# **metfark** Meteorological File Archive service
+# **metfark** Meteorological File ARchive Kit
 
-The **metfark** Meteorlogical File Archive service provides users with a web-interface for specifying statistical verification of model results against observations. The statistical output is put in PostScript graphics files. The observations must be in BUFR files and the model data must be in NetCDF files.
+**THIS SYSTEM IS UNDER DEVELOPMENT**
+
+The **metfark** Meteorlogical File Archive Kit provides users with a web-interface for specifying the information necessary to colocate NetCDF model forecast fiels with BUFR meteorological observations. 
+
+The output products are:
+1. The observation index, a system file containing a register of availiable observation files,
+2. The model index, a system file containing a register of the available model files,
+3. The colocation output, a XML file that contains detailed colocated data from one observation- and model- index,
+4. The Table- and graphics- output file, which contains data from one or more colocation data sets.
+
+The system contains a parser that is used extensively, and it is capable of colocating **Radiosonde data** with **Ensemble forecasts**.
 
 The metfark contains all code and setup instructions for installing and running the **metfark** on an Apache2 webserver on Ubuntu Xenial.
 
