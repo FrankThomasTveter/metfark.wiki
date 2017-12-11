@@ -43,6 +43,7 @@ Install perl library
 
     sudo apt-get install -y libfile-touch-perl 
 
+    sudo apt-get install -y libfile-copy-recursive-perl
 
 Optional, if you will make debian-packages (with self-testing):
 
@@ -96,7 +97,9 @@ Kill the `sudo su` shell:
 
     cd /metfark
 
-    git clone https://github.com/FrankThomasTveter/metfark 
+    git clone https://github.com/FrankThomasTveter/metfark
+
+    emacs /metfark/metfark/metfark/fark/lib/farkdir.pm # edit directory paths...
 
 ### Compile the **metfark** code
 
