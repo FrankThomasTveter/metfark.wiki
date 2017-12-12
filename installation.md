@@ -348,3 +348,8 @@ Note that **metfark** system files are here located in the perl library search d
       sudo chown  www-data /var/www/.ssh
       sudo -u www-data ssh-keygen
 
+Copy public key to remote server for passwordless login:
+
+      ssh-copy-id user@remote.host
+      ssh user@remote.host
+
