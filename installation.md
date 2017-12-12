@@ -95,15 +95,20 @@ Kill the `sudo su` shell:
     Ctrl + d
 
 
-### Clone the **metfark** source to the `/metfark` partition
+### Clone the **metfark** source to the `/metfark` partition *******
 
     cd /metfark
 
     git clone https://github.com/FrankThomasTveter/metfark
 
-    #  emacs /metfark/metfark/metfark/fark/lib/farkdir.pm # edit directory paths...
+### Update source code
+
+    #  Installation stores config files at "/metfark/config" and not "/elysium/metfark"
     perl -pi -w -e 's|elysium/metfark|metfark/config|g;' metfark/metfark/fark/lib/farkdir.pm
     perl -pi -w -e 's|elysium|metfark|g;' metfark/metfark/fark/lib/farkdir.pm
+
+    # installation uses remote shells
+    perl -pi -W -e 's/fark_/rsh_/g;' metfark/html/js/*.js
 
 ### Compile the **metfark** code
 
