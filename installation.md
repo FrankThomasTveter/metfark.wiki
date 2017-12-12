@@ -342,4 +342,9 @@ The **metfark** system files are located at:
 
 Note that **metfark** system files are here located in the perl library search directory `/usr/local/lib/x86_64-linux-gnu/perl/5.22.1`.
 
+### generating ssh-key for www-data
+
+      sudo mkdir /var/www/.ssh
+      sudo chown  www-data /var/www/.ssh
+      sudo -u www-data ssh-keygen
 
