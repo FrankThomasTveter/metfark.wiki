@@ -350,6 +350,7 @@ Note that **metfark** system files are here located in the perl library search d
 
 Copy public key to remote server for passwordless login:
 
-      ssh-copy-id user@remote.host
-      ssh user@remote.host
+      ## ssh-copy-id user@remote # will not work unless you log in as www-data...
+      cat /var/www/.ssh/id_rsa.pub | ssh user@remote 'cat >> .ssh/authorized_keys'
+      sudo -u www-data ssh user@remote
 
