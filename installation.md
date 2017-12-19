@@ -20,11 +20,12 @@
  
     sudo apt install -y gparted
 
-Install emacs (and get rid of the default electric-indentation-mode):
+Install emacs (and get rid of the default "helpful" default modes):
 
      sudo apt-get install -y emacs
 
      echo "(when (fboundp 'electric-indent-mode) (electric-indent-mode -1))" >> ~/.emacs
+     echo "(setq search-whitespace-regexp nil)" >> ~/.emacs
 
 Install `fimex`
 
