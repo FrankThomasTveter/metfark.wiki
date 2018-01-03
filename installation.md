@@ -151,6 +151,8 @@ Optional, if you want to create and install debian packages (you still need to d
     
     ls
 
+    perl -pi -w -e 's|Timeout 3000|Timeout 86400|g;' apache2.conf
+
     cd sites-enabled/
 
     # emacs 000-default.conf
