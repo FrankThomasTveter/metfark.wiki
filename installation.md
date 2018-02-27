@@ -20,6 +20,8 @@
  
     sudo apt install -y gparted
 
+    sudo apt-get install -y libnetcdff-dev
+
 Install emacs (and get rid of the default "helpful" default modes):
 
      sudo apt-get install -y emacs
@@ -32,7 +34,7 @@ Install `fimex`
     # sudo add-apt-repository -y ppa:met-norway/fimex
     # sudo apt-get update
     # apt-cache search fimex
-    # sudo apt-get install -y libfimexf-dev libnetcdff-dev
+    # sudo apt-get install -y libnetcdff-dev
 
 Install perl library
 
