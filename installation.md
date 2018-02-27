@@ -160,8 +160,8 @@ Optional, if you want to create and install debian packages (you still need to d
     # emacs 000-default.conf
     perl -pi -w -e 's|DocumentRoot \/var\/www\/html
     |DocumentRoot \/var\/www\/html
-            ScriptAlias \"\/metfark\/cgi-bin\/\" \"\/var\/www\/cgi-bin\/metfark\/\"
-            <Directory \"\/var\/www\/cgi-bin\/metfark\/\">
+            ScriptAlias \"\/cgi-bin\/\" \"\/var\/www\/cgi-bin\/\"
+            <Directory \"\/var\/www\/cgi-bin\/\">
                AllowOverride None
                Options +ExecCGI -MultiViews +SymLinksIfOwnerMatch
                Require all granted
@@ -233,10 +233,12 @@ Optional, if you want to create and install debian packages (you still need to d
 ### Move the html and cgi-bin code to their dedicated directories
 
     cd /metfark/metfark
-    sudo mkdir -p /var/www/html/metfark /var/www/cgi-bin/metfark /metfark/config/splus
-    sudo cp -prd html/*     /var/www/html/metfark  
-    sudo cp -prd cgi-bin/*  /var/www/cgi-bin/metfark
+    sudo mkdir -p /var/www/html /var/www/cgi-bin 
+    sudo cp -prd html/*     /var/www/html  
+    sudo cp -prd cgi-bin/*  /var/www/cgi-bin
     sudo cp -prd splus/*    /metfark/config/splus
+    cd /metfark/config
+    sudo mkdir -auto  coloc  fill  index  lock  log  mod  obs  old  plot  reg  splus  use
 
 ### (Re)start apache2 webserver
 
