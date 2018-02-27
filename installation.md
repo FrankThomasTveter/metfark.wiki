@@ -22,6 +22,8 @@
 
     sudo apt-get install -y libnetcdff-dev
 
+    sudo apt-get install -y nfs-common 
+
 Install emacs (and get rid of the default "helpful" default modes):
 
      sudo apt-get install -y emacs
@@ -102,6 +104,9 @@ Other /etc/fstab mounts:
     nfs-int-gw-b.met.no:/lustre/storeB/immutable/  /lustre/storeB/immutable  nfs _netdev,ro,tcp,sloppy,soft,nfsvers=3,auto 0 0
     nfs-int-gw-b.met.no:/lustre/storeA/project/nwp/fark    /lustre/storeA/project/nwp/fark   nfs   _netdev,rw,udp,intr,vers=3,rsize=8192,wsize=8192
 
+
+      mkdir -p /lustre/storeB/users /lustre/storeB/project /lustre/storeB/immutable /lustre/storeA/project/nwp/fark 
+      chmod a+wx /lustre/storeB/users /lustre/storeB/project /lustre/storeB/immutable /lustre/storeA/project/nwp/fark 
 
 
 Kill the `sudo su` shell:
