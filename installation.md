@@ -95,6 +95,15 @@ Mount `/dev/vdb1` on `/metfark`:
 
     chmod a+rwx /metfark
 
+Other /etc/fstab mounts:
+
+    nfs-int-gw-b.met.no:/lustre/storeB/users/      /lustre/storeB/users    nfs _netdev,ro,tcp,sloppy,soft,nfsvers=3,auto 0 0
+    nfs-int-gw-b.met.no:/lustre/storeB/project/    /lustre/storeB/project  nfs _netdev,ro,tcp,sloppy,soft,nfsvers=3,auto 0 0
+    nfs-int-gw-b.met.no:/lustre/storeB/immutable/  /lustre/storeB/immutable  nfs _netdev,ro,tcp,sloppy,soft,nfsvers=3,auto 0 0
+    nfs-int-gw-b.met.no:/lustre/storeA/project/nwp/fark    /lustre/storeA/project/nwp/fark   nfs   _netdev,rw,udp,intr,vers=3,rsize=8192,wsize=8192
+
+
+
 Kill the `sudo su` shell:
 
     Ctrl + d
@@ -367,4 +376,12 @@ Copy public key to remote server for passwordless login:
       ## ssh-copy-id user@remote # will not work unless you log in as www-data...
       cat /var/www/.ssh/id_rsa.pub | ssh user@remote 'cat >> .ssh/authorized_keys'
       sudo -u www-data ssh user@remote
+
+Crontab entries:
+
+      #m h    dom mon       dow command
+      0   1  *   *         *   ( nice /var/www/cgi-bin/fark_auto.pl '?root=auto.cfg&cron=daily'     > /metfark/log/fark_daily.log 2>&1 )
+      0   2  *   *         6   ( nice /var/www/cgi-bin/fark_auto.pl '?root=auto.cfg&cron=weekly'    > /metfark/log/fark_weekly.log 2>&1 )
+      0   3  1   *         *   ( nice /var/www/cgi-bin/fark_auto.pl '?root=auto.cfg&cron=monthly'   > /metfark/log/fark_monthly.log 2>&1 )
+      0   4  1   1,4,7,10  *   ( nice /var/www/cgi-bin/fark_auto.pl '?root=auto.cfg&cron=quarterly' > /metfark/log/fark_quarterly.log 2>&1 )
 
