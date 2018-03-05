@@ -385,8 +385,7 @@ Copy public key to remote server for passwordless login:
 Crontab entries:
 
       #m h    dom mon       dow command
-      0   1  *   *         *   ( nice /var/www/cgi-bin/fark_auto.pl '?root=auto.cfg&cron=daily'     > /metfark/log/fark_daily.log 2>&1 )
-      0   2  *   *         6   ( nice /var/www/cgi-bin/fark_auto.pl '?root=auto.cfg&cron=weekly'    > /metfark/log/fark_weekly.log 2>&1 )
-      0   3  1   *         *   ( nice /var/www/cgi-bin/fark_auto.pl '?root=auto.cfg&cron=monthly'   > /metfark/log/fark_monthly.log 2>&1 )
-      0   4  1   1,4,7,10  *   ( nice /var/www/cgi-bin/fark_auto.pl '?root=auto.cfg&cron=quarterly' > /metfark/log/fark_quarterly.log 2>&1 )
-
+      0   2  *   *         *   ( wget -O  /metfark/log/fark_daily.log 'http://fark.met.no/cgi-bin/fark_auto.pl?root=auto.cfg&cron=daily' > /metfark/log/cron_daily.log 2>&1)
+      0   3  *   *         6   ( wget -O  /metfark/log/fark_weekly.log 'http://fark.met.no/cgi-bin/fark_auto.pl?root=auto.cfg&cron=weekly' > /metfark/log/cron_weekly.log 2>&1)
+      0   4  1   *         *   ( wget -O  /metfark/log/fark_monthly.log 'http://fark.met.no/cgi-bin/fark_auto.pl?root=auto.cfg&cron=monthly' > /metfark/log/cron_monthly.log 2>&1)
+      0   5  1   1,4,7,10  *   ( wget -O  /metfark/log/fark_quarterly.log 'http://fark.met.no/cgi-bin/fark_auto.pl?root=auto.cfg&cron=quarterly' > /metfark/log/cron_quarterly.log 2>&1 )
