@@ -28,6 +28,10 @@ Install emacs (and get rid of the default "helpful" default modes):
 
      sudo apt-get install -y emacs
 
+     sudo apt-get -y install dbus-x11
+
+     sudo apt-get install libcanberra-gtk-module  libcanberra-gtk3-module
+
      echo "(when (fboundp 'electric-indent-mode) (electric-indent-mode -1))" >> ~/.emacs
      echo "(setq search-whitespace-regexp nil)" >> ~/.emacs
 
