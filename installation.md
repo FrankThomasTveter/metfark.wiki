@@ -400,13 +400,17 @@ Crontab entries:
 
       mkdir -P /metfark/metfark/metfark/libeccodes/build; cd /metfark/metfark/metfark/libeccodes/build
 
-      wget "https://software.ecmwf.int/wiki/download/attachments/45757960/eccodes-2.7.0-Source.tar.gz?api=v2" -O eccodes.tar.gz
+      wget "https://software.ecmwf.int/wiki/download/attachments/45757960/eccodes-2.7.0-Source.tar.gz?api=v2" -O eccodes-2.7.0-Source.tar.gz
 
-      cmake -DCMAKE_INSTALL_PREFIX=/metfark/metfark/metfark/libeccodes eccodes 
+      gunzip eccodes-2.7.0-Source.tar.gz
+
+      tar xvf eccodes-2.7.0-Source.tar
+
+      cmake -DCMAKE_INSTALL_PREFIX=/metfark/metfark/metfark/libeccodes BUILD_SHARED_LIBS=BOTH eccodes-2.7.0-Source 
 
       make
 
       ctest
 
-      sudo make install
+      make install
 
