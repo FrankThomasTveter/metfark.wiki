@@ -393,3 +393,20 @@ Crontab entries:
       0   3  *   *         6   ( wget --tries=1 -O  /metfark/log/fark_weekly.log 'http://fark.met.no/cgi-bin/fark_auto.pl?root=auto.cfg&cron=weekly' > /metfark/log/cron_weekly.log 2>&1)
       0   4  1   *         *   ( wget --tries=1 -O  /metfark/log/fark_monthly.log 'http://fark.met.no/cgi-bin/fark_auto.pl?root=auto.cfg&cron=monthly' > /metfark/log/cron_monthly.log 2>&1)
       0   5  1   1,4,7,10  *   ( wget --tries=1 -O  /metfark/log/fark_quarterly.log 'http://fark.met.no/cgi-bin/fark_auto.pl?root=auto.cfg&cron=quarterly' > /metfark/log/cron_quarterly.log 2>&1 )
+
+### Installing new eccodes
+
+      sudo apt install cmake
+
+      mkdir -P /metfark/metfark/metfark/libeccodes/build; cd /metfark/metfark/metfark/libeccodes/build
+
+      wget "https://software.ecmwf.int/wiki/download/attachments/45757960/eccodes-2.7.0-Source.tar.gz?api=v2" -O eccodes.tar.gz
+
+      cmake -DCMAKE_INSTALL_PREFIX=/metfark/metfark/metfark/libeccodes eccodes 
+
+      make
+
+      ctest
+
+      sudo make install
+
