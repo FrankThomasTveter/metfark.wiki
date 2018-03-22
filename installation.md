@@ -406,7 +406,7 @@ Crontab entries:
 
       tar xvf eccodes-2.7.0-Source.tar
 
-      cmake -DCMAKE_INSTALL_PREFIX=/metfark/metfark/metfark/libeccodes BUILD_SHARED_LIBS=BOTH eccodes-2.7.0-Source 
+      cmake -DCMAKE_INSTALL_PREFIX=/metfark/metfark/metfark/libeccodes -DBUILD_SHARED_LIBS=BOTH eccodes-2.7.0-Source 
 
       make
 
