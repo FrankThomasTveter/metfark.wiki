@@ -262,6 +262,11 @@ Optional, if you want to create and install debian packages (you still need to d
 
     sudo service apache2 restart
 
+    service apache2 status
+
+    nmap -p 80 pc4804.pc.met.no
+
+
 The apache2 webserver should now be running and available under your [localhost](http://localhost/index.html).
 
 ### Test your installation
