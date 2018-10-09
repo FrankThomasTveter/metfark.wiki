@@ -399,7 +399,7 @@ Crontab entries:
       0   4  1   *         *   ( wget --tries=1 -O  /metfark/log/fark_monthly.log 'http://fark.met.no/cgi-bin/fark_auto.pl?root=auto.cfg&cron=monthly' > /metfark/log/cron_monthly.log 2>&1)
       0   5  1   1,4,7,10  *   ( wget --tries=1 -O  /metfark/log/fark_quarterly.log 'http://fark.met.no/cgi-bin/fark_auto.pl?root=auto.cfg&cron=quarterly' > /metfark/log/cron_quarterly.log 2>&1 )
 
-### Installing new eccodes
+### Installing new eccodes (not used due to inferior performance)
 
       sudo apt install cmake
 
