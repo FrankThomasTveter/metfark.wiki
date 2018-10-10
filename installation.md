@@ -1,5 +1,6 @@
 # metfark installation documentation
 
+[Compile the metfark code](#compile-the-metfark-code)  
 [Re-install metfark](#re-install-metfark)  
 
 ### Remote login
