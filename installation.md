@@ -1,6 +1,6 @@
 # metfark installation documentation
 
-[Re-install metfark](#Re-install-metfark)  
+[Re-install metfark](#re-install-metfark)  
 
 ### Remote login
 Remote login to your Ubuntu Xenial server (with graphics-forwarding)
