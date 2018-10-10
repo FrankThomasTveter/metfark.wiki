@@ -1,6 +1,9 @@
 # metfark installation documentation
 
-### Remote login to your Ubuntu Xenial server (with graphics-forwarding)
+[Re-install metfark](#Re-install-metfark)  
+
+### Remote login
+Remote login to your Ubuntu Xenial server (with graphics-forwarding)
 
     ssh -X <ubuntu>@<metfark.met.no>
 
@@ -64,7 +67,8 @@ Optional, if you will make debian-packages (with self-testing):
 
     sudo apt-get -y install debhelper
 
-### Generate any missing "locale" (optional)
+### Missing locale
+Generate any missing "locale" (optional)
 
 This gets rid of annoying "locale" warnings.
 
@@ -72,14 +76,16 @@ This gets rid of annoying "locale" warnings.
 
     # sudo locale-gen "en_US.UTF-8"
 
-### Make `/metfark` directory
+### Make metfark directory
 
     sudo mkdir /metfark
 
     sudo chmod a+rwx /metfark
 
 
-### Optional, mount a new partition (`/dev/vdb1`) on `/metfark`
+### Mount partition 
+
+Mount new partition (`/dev/vdb1`) on `/metfark`. 
 
 Create a new partition on your unformatted disk:
 
