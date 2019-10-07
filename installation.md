@@ -308,9 +308,11 @@ Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
 
     cd metfark/metfark/fark;./run.sh
 
-    sudo rm -rf /var/www/html/metfark;    sudo mv /astro/metfark/html/metfark     /var/www/html
+    cd ../../;
 
-    sudo rm -rf /var/www/cgi-bin/metfark; sudo mv /astro/metfark/cgi-bin/metfark  /var/www/cgi-bin  
+    sudo rm -rf /var/www/html/metfark;    sudo mv html/metfark     /var/www/html
+
+    sudo rm -rf /var/www/cgi-bin/metfark; sudo mv cgi-bin/metfark  /var/www/cgi-bin  
 
     sudo service apache2 restart
 
