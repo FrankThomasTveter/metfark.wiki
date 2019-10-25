@@ -314,6 +314,8 @@ Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
 
     sudo rm -rf /var/www/cgi-bin/metfark; sudo mv cgi-bin  /var/www/cgi-bin/metfark
 
+    cd /var/www/cgi-bin/metfark; ./fark_init.pl
+
     sudo service apache2 restart
 
 ### Notes on local **metfark** installation
