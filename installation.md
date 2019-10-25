@@ -134,15 +134,15 @@ Kill the `sudo su` shell:
 ### Update source code
 
     #  Installation stores config files at "/metfark/config" and not "/elysium/metfark"
-    perl -pi -w -e 's|elysium/metfark|metfark/config|g;' metfark/metfark/fark/lib/farkdir.pm
-    perl -pi -w -e 's|elysium|metfark|g;' metfark/metfark/fark/lib/farkdir.pm
+    perl -pi -w -e 's|elysium/metfark|metfark/config|g;' metfark/src/fark/lib/farkdir.pm
+    perl -pi -w -e 's|elysium|metfark|g;' metfark/src/fark/lib/farkdir.pm
 
     # installation uses remote shells
     perl -pi -W -e 's/fark_/rsh_/g;' metfark/html/js/*.js
 
 ### Compile the **metfark** code
 
-    cd metfark/metfark;make
+    cd metfark/src;make
 
     cd fark;perl Makefile.PL; make clean; perl Makefile.PL; make
 
@@ -257,7 +257,7 @@ Optional, if you want to create and install debian packages (you still need to d
 
 ### Move the html and cgi-bin code to their dedicated directories
 
-    cd /metfark/metfark
+    cd /metfark/src
     sudo mkdir -p /var/www/html /var/www/cgi-bin 
     sudo cp -prd html/*     /var/www/html  
     sudo cp -prd cgi-bin/*  /var/www/cgi-bin
@@ -306,7 +306,7 @@ Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
 
     git clone https://github.com/FrankThomasTveter/metfark 
 
-    cd metfark/metfark/fark;./run.sh
+    cd metfark/src/fark;./run.sh
 
     cd ../../;
 
@@ -321,7 +321,7 @@ If you can not run root commands (sudo), and have to run the scripts offline fro
 
     git clone https://github.com/FrankThomasTveter/metfark 
 
-    cd metfark/metfark/;make
+    cd metfark/src/;make
 
     cd fark;perl Makefile.PL; make clean; perl Makefile.PL; make
 
@@ -338,7 +338,7 @@ You may specify additional perl library search directories using a `use lib` sta
       #!/usr/bin/perl
       #
       use 5.006;
-      use lib '/tmp/build_ee1ebcc2df7a4ead15b8692674cde431/metfark/metfark/fark/perl/blib';
+      use lib '/tmp/build_ee1ebcc2df7a4ead15b8692674cde431/metfark/src/fark/perl/blib';
       use fark::fark;
       ...
 
@@ -357,7 +357,7 @@ If you ignore this warning and try to execute the `offline.pl` script, perl will
 
       fark.so: undefined symbol: _gfortran_st_open
 
-To fix this you should try to specify the directory where the gfortran library resides in a `-L/full/path/` statement in the `LIBS` variable in the `metfark/metfark/fark/Makefile.PL` file before re-compiling **metfark** in `metfark/metfark/fark`:
+To fix this you should try to specify the directory where the gfortran library resides in a `-L/full/path/` statement in the `LIBS` variable in the `metfark/src/fark/Makefile.PL` file before re-compiling **metfark** in `metfark/src/fark`:
 
       make clean; perl Makefile.PL; make
 
@@ -412,7 +412,7 @@ Crontab entries:
 
       sudo apt install cmake
 
-      mkdir -P /metfark/metfark/metfark/libeccodes/build; cd /metfark/metfark/metfark/libeccodes/build
+      mkdir -P /metfark/src/metfark/libeccodes/build; cd /metfark/src/metfark/libeccodes/build
 
       wget "https://software.ecmwf.int/wiki/download/attachments/45757960/eccodes-2.7.0-Source.tar.gz?api=v2" -O eccodes-2.7.0-Source.tar.gz
 
@@ -420,7 +420,7 @@ Crontab entries:
 
       tar xvf eccodes-2.7.0-Source.tar
 
-      cmake -DCMAKE_INSTALL_PREFIX=/metfark/metfark/metfark/libeccodes -DBUILD_SHARED_LIBS=BOTH eccodes-2.7.0-Source 
+      cmake -DCMAKE_INSTALL_PREFIX=/metfark/src/metfark/libeccodes -DBUILD_SHARED_LIBS=BOTH eccodes-2.7.0-Source 
 
       make
 
