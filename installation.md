@@ -216,6 +216,11 @@ Optional, if you want to create and install debian packages (you still need to d
 
     Ctrl + c
 
+### Optional, add user with give uid
+
+    sudo useradd -u 65538 fark
+    sudo addgroup -gid 65538 metfark 
+
 ### Optional, add mod_perl (does not work...)
 
     sudo apt-get -y install libapache2-mod-perl2
