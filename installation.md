@@ -266,9 +266,10 @@ Optional, if you want to create and install debian packages (you still need to d
     sudo mkdir -p /var/www/html /var/www/cgi-bin 
     sudo cp -prd html/*     /var/www/html  
     sudo cp -prd cgi-bin/*  /var/www/cgi-bin
-    sudo cp -prd splus/*    /metfark/config/splus
+    sudo mkdir /metfark/config /metfark/config/splus
+    sudo cp -prd /metfark/metfark/splus/*    /metfark/config/splus
     cd /metfark/config
-    sudo mkdir -auto  coloc  fill  index  lock  log  mod  obs  old  plot  reg  splus  use
+    sudo mkdir -auto  coloc  fill  index  lock  log  mod  obs  old  plot  reg  use
 
 ### (Re)start apache2 webserver
 
