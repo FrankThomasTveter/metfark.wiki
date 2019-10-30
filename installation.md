@@ -262,7 +262,7 @@ Optional, if you want to create and install debian packages (you still need to d
 
 ### Move the html and cgi-bin code to their dedicated directories
 
-    cd /metfark/metfark/src
+    cd /metfark/metfark
     sudo mkdir -p /var/www/html /var/www/cgi-bin 
     sudo cp -prd html/*     /var/www/html  
     sudo cp -prd cgi-bin/*  /var/www/cgi-bin
