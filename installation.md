@@ -140,7 +140,7 @@ Kill the `sudo su` shell:
     perl -pi -w -e 's|elysium|metfark|g;' metfark/src/fark/lib/farkdir.pm
 
     # installation uses remote shells
-    perl -pi -W -e 's/fark_/rsh_/g;' metfark/html/js/*.js
+    # perl -pi -W -e 's/fark_/rsh_/g;' metfark/html/js/*.js
 
 ### Compile the **metfark** code
 
