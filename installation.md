@@ -56,6 +56,8 @@ Install perl library
 
     sudo apt-get install -y libfile-touch-perl 
 
+    sudo apt-get install -y perl-tk
+
     sudo apt-get install -y libfile-copy-recursive-perl
 
     sudo apt-get install -y liburi-encode-perl
