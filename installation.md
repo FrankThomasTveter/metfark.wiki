@@ -413,10 +413,11 @@ Copy public key to remote server for passwordless login:
 Crontab entries:
 
       #m h    dom mon       dow command
-      0   2  *   *         *   ( wget --tries=1 -O  /metfark/log/fark_daily.log 'http://fark.met.no/cgi-bin/fark_auto.pl?root=auto.cfg&cron=daily' > /metfark/log/cron_daily.log 2>&1)
-      0   3  *   *         6   ( wget --tries=1 -O  /metfark/log/fark_weekly.log 'http://fark.met.no/cgi-bin/fark_auto.pl?root=auto.cfg&cron=weekly' > /metfark/log/cron_weekly.log 2>&1)
-      0   4  1   *         *   ( wget --tries=1 -O  /metfark/log/fark_monthly.log 'http://fark.met.no/cgi-bin/fark_auto.pl?root=auto.cfg&cron=monthly' > /metfark/log/cron_monthly.log 2>&1)
-      0   5  1   1,4,7,10  *   ( wget --tries=1 -O  /metfark/log/fark_quarterly.log 'http://fark.met.no/cgi-bin/fark_auto.pl?root=auto.cfg&cron=quarterly' > /metfark/log/cron_quarterly.log 2>&1 )
+      0   2  *   *         *   ( wget --tries=1 -O  /metfark/log/fark_daily.log 'http://fark.met.no/cgi-bin/fark_exec.pl?root=exec.cfg&cron=daily' > /metfark/log/cron_daily.log 2>&1)
+      0   3  *   *         6   ( wget --tries=1 -O  /metfark/log/fark_weekly.log 'http://fark.met.no/cgi-bin/fark_exec.pl?root=exec.cfg&cron=weekly' > /metfark/log/cron_weekly.log 2>&1)
+      0   4  1   *         *   ( wget --tries=1 -O  /metfark/log/fark_monthly.log 'http://fark.met.no/cgi-bin/fark_exec.pl?root=exec.cfg&cron=monthly' > /metfark/log/cron_monthly.log 2>&1)
+      0   5  1   1,4,7,10  *   ( wget --tries=1 -O  /metfark/log/fark_quarterly.log 'http://fark.met.no/cgi-bin/fark_exec.pl?root=exec.cfg&cron=quarterly' > /metfark/log/cron_quarterly.log 2>&1 )
+
 
 ### Installing new eccodes (not used due to inferior performance)
 
