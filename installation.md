@@ -64,7 +64,7 @@ Install perl library
 
     sudo apt-get install -y r-base-core
 
-    sudo apt-get install -y libdigest-perl-md5-perl
+    sudo apt-get install libdigest-md5-file-perl
 
 Optional, if you will make debian-packages (with self-testing):
 
