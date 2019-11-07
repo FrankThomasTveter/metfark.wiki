@@ -308,6 +308,14 @@ Check access to "dummy" webpage:
 
 Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
 
+### Install R-packages
+
+     cd /metfark/metfark/R
+     sudo R
+     install.packages('farkRPackage_0.2.0.tar.gz', repos=NULL)
+     q()
+     n
+
 ### Re-install **metfark**
 
     cd /metfark
