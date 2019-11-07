@@ -28,7 +28,7 @@ Remote login to your Ubuntu Xenial server (with graphics-forwarding)
 
     sudo apt-get install -y nfs-common 
 
-    sudo apt-get install -y imagemagic
+    sudo apt-get install -y imagemagic   ### display tool...
 
 Install emacs (and get rid of the default "helpful" default modes):
 
