@@ -30,6 +30,8 @@ Remote login to your Ubuntu Xenial server (with graphics-forwarding)
 
     sudo apt-get install -y imagemagic   ### display tool...
 
+    sudo apt install -y eog
+
 Install emacs (and get rid of the default "helpful" default modes):
 
      sudo apt-get install -y emacs
