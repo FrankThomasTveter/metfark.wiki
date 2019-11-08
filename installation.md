@@ -315,8 +315,16 @@ Check browser client errors in Firefox Web-Konsole: `Ctrl+shift+K`
      cd /metfark/metfark/R
      sudo R
      install.packages('farkRPackage_0.2.0.tar.gz', repos=NULL)
+     install.packages("knitr")    ### so that u can rebuild farkRPackage
      q()
      n
+
+### Re-build farkRPackage
+
+     cd /metfar/metfark/R/
+     R CMD build farkRPackage 
+     sudo R -e 'install.packages("farkRPackage_0.2.0.tar.gz", repos=NULL)' 
+     Rscript --vanilla splus/synop test.table output/test/
 
 ### Re-install **metfark**
 
